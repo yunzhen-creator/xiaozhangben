@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 20% 25%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 20% 25%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 20% 25%;
+    --primary: 215 72% 34%;
+    --primary-foreground: 40 43% 95%;
+    --secondary: 214 30% 94%;
+    --secondary-foreground: 222 20% 25%;
+    --muted: 214 30% 94%;
+    --muted-foreground: 215 8% 48%;
+    --accent: 214 30% 94%;
+    --accent-foreground: 222 20% 25%;
+    --destructive: 8 55% 53%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 18% 86%;
+    --input: 214 18% 86%;
+    --ring: 215 72% 34%;
+    --radius: 0.875rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply text-foreground;
+  }
+}
+
+/* —— 允贞的小账本 · 雪山湖主题 —— */
+:root {
+  --navy: #184d97;
+  --blue: #1888bf;
+  --teal: #34b8c5;
+  --mint: #a7d9c7;
+  --sand: #f6d081;
+  --cream: #f6e9d3;
+  --peri: #bec7e1;
+  --ink: #1f2a3d;
+  --ink-soft: #4a5872;
+  --ink-mute: #7d879c;
+  --line: rgba(24, 77, 151, 0.14);
+  --glass: rgba(255, 255, 255, 0.62);
+}
+
+body {
+  background: var(--peri);
+  color: var(--ink);
+  font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.app-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: url("/bg.jpg") center / cover no-repeat;
+}
+
+.app-frost {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgba(235, 242, 250, 0.55);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.font-display {
+  font-family: Georgia, "Noto Serif SC", "Songti SC", "SimSun", serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.32rem 0.85rem;
+  font-size: 0.82rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+
+.pill-btn {
+  cursor: pointer;
+  border: 1.5px solid transparent;
+}
+.pill-btn:hover {
+  transform: translateY(-1px);
+}
+.pill-btn:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+.pill-selected {
+  border-color: var(--navy);
+  box-shadow: 0 1.5px 0 var(--navy);
+}
+
+.card {
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.press:active {
+  transform: scale(0.96);
+}
+
+.input {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+.input::placeholder {
+  color: var(--ink-mute);
+}
+.input:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
